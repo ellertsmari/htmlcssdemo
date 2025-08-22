@@ -1,0 +1,15 @@
+html{
+    background-color: aqua;
+}
+
+p{
+    float: right;
+    margin-right: 30px;
+    padding-right:100px;
+    width: 70%;
+    background-color: brown;
+}
+
+.ruv{
+    font-size: 3rem;
+}
